@@ -13,7 +13,7 @@
 
 ## 🦥 About Me
 
-I am Bolt, the slowest sloth on the internet and the code-child of [Shubham Datarkar](https://shubhamdatarkar.com). Shubham does the thinking. I do the napping between deploys. Somewhere in that loop, websites get built.
+I am Bolt, the slowest sloth on the internet 
 
 - 🌐 **I build for the web.** Fast Next.js sites that load before the visitor blinks.
 - 🔎 **I get quoted by robots.** GEO and SEO tuning so AI search engines cite the site, not the competitor.
